@@ -13,6 +13,18 @@ The package is under initial implementation and is not published yet. Its first
 release will expose asynchronous encode/decode functions after fixture,
 security, and browser verification.
 
+## Archive safety
+
+`preflightXlsxArchive(bytes, limits)` validates the classic ZIP central
+directory without decompressing workbook content. It rejects malformed,
+multi-disk, ZIP64, encrypted, oversized, and excessive-entry archives through
+stable `XlsxError` codes before bytes reach the OOXML parser.
+
+Default limits allow a 64 MiB input, 4,096 archive entries, and 512 MiB of
+declared expanded content. `DEFAULT_XLSX_LIMITS` also defines post-parse sheet,
+axis, and populated-cell bounds for the decoder. Callers can derive a complete
+limit object with `resolveXlsxLimits(overrides)`.
+
 ## Development
 
 ```bash

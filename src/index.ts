@@ -1,2 +1,7 @@
-/** XLSX byte codecs are introduced behind this package seam. */
-export {};
+export {
+  DEFAULT_XLSX_LIMITS,
+  resolveXlsxLimits,
+  type XlsxLimits,
+} from "./XlsxLimits";
+export { XlsxError, type XlsxErrorCode } from "./XlsxError";
+export { preflightXlsxArchive, type XlsxArchiveSummary } from "./ZipPreflight";
