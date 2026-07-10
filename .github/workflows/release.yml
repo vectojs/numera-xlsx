@@ -3,7 +3,7 @@ name: Publish Package
 on:
   push:
     tags:
-      - "@vectojs/sheets-xlsx@*"
+      - "@vectojs/numera-xlsx@*"
 
 permissions:
   contents: write
@@ -21,7 +21,7 @@ jobs:
         env:
           TAG: ${{ github.ref_name }}
         run: |
-          EXPECTED_VERSION="${TAG#@vectojs/sheets-xlsx@}"
+          EXPECTED_VERSION="${TAG#@vectojs/numera-xlsx@}"
           PACKAGE_VERSION=$(bun -e "console.log(require('./package.json').version)")
           test "$EXPECTED_VERSION" = "$PACKAGE_VERSION"
       - run: bun run format:check

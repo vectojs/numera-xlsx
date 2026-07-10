@@ -1,9 +1,9 @@
-# @vectojs/sheets-xlsx
+# @vectojs/numera-xlsx
 
-> Guarded XLSX import and export for the VectoJS Sheets family.
+> Guarded XLSX import and export for the Numera family.
 
-`@vectojs/sheets-xlsx` converts between environment-neutral `Uint8Array` XLSX
-archives and the pure `@vectojs/sheets-core` workbook model. It owns OOXML
+`@vectojs/numera-xlsx` converts between environment-neutral `Uint8Array` XLSX
+archives and the pure `@vectojs/numera-core` workbook model. It owns OOXML
 mapping, resource limits, ZIP preflight, and Excel unit conversion; it has no
 Canvas, DOM, filesystem, CLI, or MCP responsibility.
 
@@ -23,7 +23,7 @@ just verify
 ## Release
 
 Public interface changes require a Changeset. Publishing is triggered only by
-an exact `@vectojs/sheets-xlsx@<version>` Git tag after CI and CodeQL pass.
+an exact `@vectojs/numera-xlsx@<version>` Git tag after CI and CodeQL pass.
 
 ## License
 

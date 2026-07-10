@@ -1,19 +1,19 @@
 {
-  "name": "@vectojs/sheets-xlsx",
+  "name": "@vectojs/numera-xlsx",
   "version": "0.0.0",
-  "description": "Guarded XLSX import and export for the VectoJS Sheets family.",
+  "description": "Guarded XLSX import and export for the Numera family.",
   "license": "MIT",
   "publishConfig": {
     "access": "public"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/vectojs/sheets-xlsx.git"
+    "url": "git+https://github.com/vectojs/numera-xlsx.git"
   },
   "bugs": {
-    "url": "https://github.com/vectojs/sheets-xlsx/issues"
+    "url": "https://github.com/vectojs/numera-xlsx/issues"
   },
-  "homepage": "https://github.com/vectojs/sheets-xlsx#readme",
+  "homepage": "https://github.com/vectojs/numera-xlsx#readme",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
@@ -39,7 +39,7 @@
     "test": "bun test"
   },
   "dependencies": {
-    "@vectojs/sheets-core": "0.3.0",
+    "@vectojs/numera-core": "0.3.0",
     "exceljs": "4.4.0"
   },
   "devDependencies": {
