@@ -13,6 +13,11 @@ The package is under initial implementation and is not published yet. Its first
 release will expose asynchronous encode/decode functions after fixture,
 security, and browser verification.
 
+`encodeXlsx(workbook)` is now available for ordered Core workbooks. It maps
+sparse literals, formulas with cached results, supported cell formats, logical
+axis defaults/overrides, and active-sheet intent into standard OOXML without
+iterating the whole logical grid.
+
 ## Archive safety
 
 `preflightXlsxArchive(bytes, limits)` validates the classic ZIP central

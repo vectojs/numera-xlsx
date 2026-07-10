@@ -5,3 +5,4 @@ export {
 } from "./XlsxLimits";
 export { XlsxError, type XlsxErrorCode } from "./XlsxError";
 export { preflightXlsxArchive, type XlsxArchiveSummary } from "./ZipPreflight";
+export { encodeXlsx } from "./encodeXlsx";

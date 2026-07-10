@@ -9,6 +9,8 @@ All notable changes to this project are documented in this file.
 - Initial repository, package, governance, and verification contracts.
 - Bounded ZIP central-directory preflight with typed malformed-archive, ZIP64,
   encryption, unsupported-content, and resource-limit errors.
+- Sparse Core workbook encoding to XLSX with ordered sheets, active tab,
+  literals, formulas, basic formats, and logical row/column metric conversion.
 
 ### Changed
 
