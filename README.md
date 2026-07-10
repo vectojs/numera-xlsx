@@ -18,6 +18,12 @@ sparse literals, formulas with cached results, supported cell formats, logical
 axis defaults/overrides, and active-sheet intent into standard OOXML without
 iterating the whole logical grid.
 
+`decodeXlsx(bytes, { limits })` preflights the archive before parsing, then
+imports compatible cells, basic formats, sparse dimensions, sheet order, and
+active tab into a Core workbook. Unsupported rich text, non-`#REF!` Excel
+errors, and text that Core cannot represent without a literal escape fail with
+stable typed errors rather than being silently changed.
+
 ## Archive safety
 
 `preflightXlsxArchive(bytes, limits)` validates the classic ZIP central

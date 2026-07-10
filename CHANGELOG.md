@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.0
+
+### Minor Changes
+
+- Publish guarded XLSX encode/decode for Numera Core workbooks, including ZIP
+  preflight, typed resource errors, sparse formats, dimensions, and active tabs.
+
 All notable changes to this project are documented in this file.
 
 ## Unreleased
@@ -11,6 +18,8 @@ All notable changes to this project are documented in this file.
   encryption, unsupported-content, and resource-limit errors.
 - Sparse Core workbook encoding to XLSX with ordered sheets, active tab,
   literals, formulas, basic formats, and logical row/column metric conversion.
+- Guarded XLSX decoding into Core snapshots with post-parse workbook limits,
+  sparse format-only cell preservation, and explicit unsupported-content errors.
 
 ### Changed
 
