@@ -1,0 +1,20 @@
+name: Bug report
+description: Report reproducible XLSX import, export, or package behavior.
+title: "bug: "
+body:
+  - type: textarea
+    attributes:
+      label: Reproduction
+      description: Provide safe steps and a minimal non-sensitive workbook when possible.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Package version and runtime
+    validations:
+      required: true

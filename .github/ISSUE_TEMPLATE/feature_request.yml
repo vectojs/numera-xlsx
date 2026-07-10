@@ -1,0 +1,16 @@
+name: Feature request
+description: Propose an XLSX compatibility or adapter improvement.
+title: "feat: "
+body:
+  - type: textarea
+    attributes:
+      label: Use case
+      description: Explain the personal spreadsheet workflow this enables.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Compatibility contract
+      description: Name the OOXML behavior or workbook feature involved.
+    validations:
+      required: true
