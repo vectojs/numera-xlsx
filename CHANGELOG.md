@@ -13,4 +13,5 @@ All notable changes to this project are documented in this file.
 ### Changed
 
 - Renamed the package and repository to `@vectojs/numera-xlsx` and adopted the
-  exact published `@vectojs/numera-core@0.3.0` document model.
+  exact published `@vectojs/numera-core@0.3.1` document model, including
+  boolean cell literal fidelity.
