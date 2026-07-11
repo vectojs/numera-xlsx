@@ -39,7 +39,7 @@
     "test": "bun test"
   },
   "dependencies": {
-    "@vectojs/numera-core": "0.3.1",
+    "@vectojs/numera-core": "0.4.0",
     "exceljs": "4.4.0"
   },
   "devDependencies": {

@@ -23,6 +23,8 @@ All notable changes to this project are documented in this file.
 
 ### Changed
 
+- Exact-pin `@vectojs/numera-core@0.4.0` so consumers share one nominal
+  Workbook type while adopting formula-aware range-transfer primitives.
 - Renamed the package and repository to `@vectojs/numera-xlsx` and adopted the
   exact published `@vectojs/numera-core@0.3.1` document model, including
   boolean cell literal fidelity.
