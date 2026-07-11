@@ -5,7 +5,7 @@
     "": {
       "name": "@vectojs/numera-xlsx",
       "dependencies": {
-        "@vectojs/numera-core": "0.4.0",
+        "@vectojs/numera-core": "0.5.0",
         "exceljs": "4.4.0",
       },
       "devDependencies": {
@@ -265,7 +265,7 @@
 
     "@typescript/typescript-win32-x64": ["@typescript/typescript-win32-x64@7.0.2", "", { "os": "win32", "cpu": "x64" }, "sha512-0BQ3HkAHHlKLSp1qRvf3SUhGpGsDuhB/jgFw75guyqbxJqEaS0Cw/VFO8i2nHglJUzQCRtMMR/IBAKE3ETMC4g=="],
 
-    "@vectojs/numera-core": ["@vectojs/numera-core@0.4.0", "", {}, "sha512-xq/z6gUw3h0QsPU8szJZCv32GzuiiMIJnrc6xDHihf4D+r3E0dIH3fN63gVUizCczuZEuTSgffBqsE7osfXABA=="],
+    "@vectojs/numera-core": ["@vectojs/numera-core@0.5.0", "", {}, "sha512-yZqhN59f9Kre5kkNpBtjRFWvbYFhcpRcHJMx3mPDerWapgbdHmPpsJyuRXxzOx+Sqt7atCpT0VnDmmIxwxWlaQ=="],
 
     "acorn": ["acorn@8.17.0", "", { "bin": { "acorn": "bin/acorn" } }, "sha512-xRQbDb9BnwDafYNn6Vwl839DYVjqXYb1XVGtWAZ1kcDc6iwAL4hg3B1dZlRiuENFeO2H53gFG3in621AdERVAg=="],
 
