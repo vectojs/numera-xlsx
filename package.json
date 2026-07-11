@@ -1,6 +1,6 @@
 {
   "name": "@vectojs/numera-xlsx",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Guarded XLSX import and export for the Numera family.",
   "license": "MIT",
   "publishConfig": {

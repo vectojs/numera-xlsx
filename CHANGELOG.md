@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.2
+
+### Patch Changes
+
+- ec0bf05: Align the exact Numera Core dependency to 0.5.0 so consumers share one
+  Workbook type while using range sorting and XLSX together.
+
 ## 0.1.1
 
 ### Patch Changes
